@@ -1,0 +1,11 @@
+? {{title}} - {{price}}
+?? {{city}}, FL
+
+{{description}}
+
+Thinking about buying this sailboat?
+Independent pre-purchase marine survey available across Florida.
+DM us before you buy.
+Forten Marine Survey — Tampa, FL.
+
+#Sailboat #FloridaSailing #BoatForSale #{{boat_type}}

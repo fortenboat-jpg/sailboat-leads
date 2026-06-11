@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+data/*.json
+data/inbox/*
+data/outbox/*
+data/imports/*
+output/*
+!data/.gitkeep
